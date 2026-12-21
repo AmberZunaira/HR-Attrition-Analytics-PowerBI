@@ -16,6 +16,8 @@ An interactive Power BI dashboard analyzing employee turnover across 1,470 recor
 - **Age Group Trends:** Early-career employees aged **18–25** show the highest turnover rate at **35.77%**, compared to **9.19%** for ages 36–45.
 - **Tenure Risk:** Attrition spikes in the early years at the company before stabilizing over time, highlighting the importance of early onboarding and retention efforts.
 
-## Tools Used
-- Microsoft Power BI
-- Data Visualization & Dashboard Design
+## Tools & Workflow
+- **Python:** Data cleaning and preparation
+- **SQL:** Querying and aggregating attrition metrics
+- **Excel:** Data inspection and formatting
+- **Power BI:** Interactive dashboard design and visualization
